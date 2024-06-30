@@ -31,4 +31,4 @@ One note though: this bug doesn't occur as long as the entity that was there bef
 
 
 
-According to the screenshots above, you can that without a mob, that with a mob, the screen has normal brightness
+According to the screenshots above, you can see that without a mob, that with a mob, the screen has normal brightness
