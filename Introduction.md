@@ -4,4 +4,4 @@ I would like to clarify a one thing about this mod:
 
 (Just in case, the fix that was discussed above is about the “Infamous tessellator bug” fix, the “Infamous lighting bug” fix at the time of writing this is simply terrible, and in no case has the right to be called a fix, but I will call it that call it only because it's easier for me)
 
-By the way, the use of “Infamous” is also not correct, since everything that I analyzed in this wiki, for some reason, was not discussed/known anywhere (well, or everyone is just trying not to mention it, I don’t know)
+By the way, everything that I analyzed in this wiki, for some reason, was not discussed/known anywhere (well, or everyone is just trying not to mention it, I don’t know)
