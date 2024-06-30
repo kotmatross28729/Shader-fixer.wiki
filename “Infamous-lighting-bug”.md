@@ -16,19 +16,11 @@ According to the screenshots above, you can see that when the player looks at th
 ### "Symptoms":
 1) Render changes brightness depending on whether there are entities in view or not
 
-### How to fix it (from this mod's side):
-
-The fix is ​​actually terrible, but it works - when the player enters the world, we create an entity in place of the player that has no gravity, no HP, no AI, no hitbox, and when rendering it uses a transparent texture, so it's not even visible. The thing is that this entity uses `ignoreFrustumCheck`, which is why it is “rendered” even if it is not in view. Another feature of it is that it will be rendered as long as the chunk in which this entity is located is rendered (and not like other entities - stops rendering after a certain distance). The most important thing is that this entity is in fact considered as if there is an entity in the player’s view, and accordingly, a bug with brightness (or lighting) will not occur. 
-
-One note though: this bug doesn't occur as long as the entity that was there before this render started, is visible on the player's screen. For example, if I place a screen block from open computers, and only then spawn an entity, the bug will still occur.
-
-
-* with fix
-
-![OC3](https://github.com/kotmatross28729/Shader-fixer/assets/110309314/330803f6-8524-4a21-b042-8901888fe884)
-
-![OC4](https://github.com/kotmatross28729/Shader-fixer/assets/110309314/000bb2a8-cdc4-496e-b133-a6db506f4aca)
 
 
 
-According to the screenshots above, you can see that without a mob, that with a mob, the screen has normal brightness
+
+
+### How to fix it :
+
+Update 06/30/2024: The fix provided from version 2.3 to current (2.4) is not valid. During extensive testing, it turned out that the fix doesn't work after re-entering the world. Also, as it turns out, the cause of this error doesn't entirely depend on when the entity was created (one of the factors, others are unknown)
