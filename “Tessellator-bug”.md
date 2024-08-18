@@ -10,7 +10,7 @@ If you have used shaders and several forge mods, you have definitely encountered
 Fixing this error is actually the simplest: using mixins, we make an Inject into the desired class, and using `Minecraft.getMinecraft().renderEngine.bindTexture()` we apply the most common white texture to the desired render. As the name suggests, this problem occurs when using a Tessellator, specifically `Tessellator.startDrawing()` and `Tessellator.startDrawingQuads()`, usually using `GL11.glDisable(GL11.GL_TEXTURE_2D);`
  It is not known exactly why, but when a certain renderer uses the simplest teselator render without using a texture, obvious visual errors appear with shaders
 
-While this fix always works well, there is one drawback - these fixes require manually create a patch for each mod that has this bug. (By the way, in 2.5 there will be an “aggressive tesselator” function, although it is STRONGLY NOT RECOMMENDED TO USE, it can fix some errors without patches, since it will modify the tessellator methods directly. This will definitely break something, so the function is just to... I don't know.)
+While this fix always works well, there is one drawback - these fixes require manually create a patch for each mod that has this bug.
 
 ### Examples of errors with "symptoms" and their fixed versions:
 
