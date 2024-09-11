@@ -1,6 +1,6 @@
 
 
-This error doesn't always occur, and most often it is not so noticeable (with the exception of some cases). This error can be seen, for example, in the Open computers mod ([with shaders fix](https://github.com/kotmatross28729/0/releases/tag/2)).
+This error doesn't always occur, and most often it is not so noticeable (with the exception of some cases). This error can be seen, for example, in the Open computers mod
 
 
 In Open computers this is a problem with the screen block.
