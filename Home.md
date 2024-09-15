@@ -1,3 +1,3 @@
 This mod wiki explains what types of problems exist when shaders and mods interact, and how this mod "fixes" it, and how it not.
 
-If you are interested in learning about the errors themselves/their fixes, go to the “Tessellator bug” and “Lighting bug” pages
+If you are interested in learning about the errors themselves/their fixes, go to the [`“Tessellator bug”`](https://github.com/kotmatross28729/Shader-fixer/wiki/%E2%80%9CTessellator-bug%E2%80%9D)/[`“Avaritia‐like Program bug”`](https://github.com/kotmatross28729/Shader-fixer/wiki/%E2%80%9CAvaritia%E2%80%90like-Program-bug%E2%80%9D)/[`“Lighting bug”`](https://github.com/kotmatross28729/Shader-fixer/wiki/%E2%80%9CLighting-bug%E2%80%9D) pages
