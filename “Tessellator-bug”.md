@@ -1,4 +1,4 @@
-If you have used shaders and several forge mods, you have definitely encountered this problem. Is the most common of all (because there are only 2 of them, lol).
+If you have used shaders and several forge mods, you have definitely encountered this problem. Is the most common of all
 
 ### "Symptoms":
 1) Distortion of colors
