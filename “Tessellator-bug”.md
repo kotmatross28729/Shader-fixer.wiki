@@ -53,3 +53,8 @@ https://github.com/kotmatross28729/Shader-fixer/assets/110309314/b772eb83-97d1-4
 * fixed
 
 ![Disappearance2](https://github.com/kotmatross28729/Shader-fixer/assets/110309314/90b2f2a5-6004-4a14-bf7e-e52b3931bd78)
+
+
+### Trivia
+
+* Complementary Shaders, somehow, don't have this bug
